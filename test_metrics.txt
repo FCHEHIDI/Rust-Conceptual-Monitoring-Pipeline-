@@ -1,0 +1,14 @@
+metric=cpu_usage;host=server01;value=45.2;ts=2026-02-04T10:00:00Z
+metric=cpu_usage;host=server01;value=48.5;ts=2026-02-04T10:00:05Z
+metric=cpu_usage;host=server01;value=52.1;ts=2026-02-04T10:00:10Z
+metric=cpu_usage;host=server01;value=55.3;ts=2026-02-04T10:00:15Z
+metric=cpu_usage;host=server01;value=150.0;ts=2026-02-04T10:00:20Z
+metric=cpu_usage;host=server01;value=58.2;ts=2026-02-04T10:00:25Z
+metric=cpu_usage;host=server01;value=62.1;ts=2026-02-04T10:00:35Z
+metric=memory_usage;host=server01;value=78.5;ts=2026-02-04T10:00:05Z
+metric=memory_usage;host=server01;value=79.2;ts=2026-02-04T10:00:10Z
+metric=memory_usage;host=server01;value=15.0;ts=2026-02-04T10:00:15Z
+metric=memory_usage;host=server01;value=81.5;ts=2026-02-04T10:00:20Z
+metric=cpu_usage;host=server02;value=92.1;ts=2026-02-04T10:00:03Z
+metric=cpu_usage;host=server02;value=88.7;ts=2026-02-04T10:00:08Z
+metric=cpu_usage;host=server02;value=91.2;ts=2026-02-04T10:00:13Z
